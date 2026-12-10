@@ -812,5 +812,16 @@
   "removed": 6054,
   "unique_last_window": 85138,
   "window_days": 30
+ },
+ {
+  "snapshot_at": "2026-12-10T09:01:01Z",
+  "snapshot_at_wib": "2026-12-10T16:01:01+07:00",
+  "total": 10000,
+  "ipv4": 9982,
+  "ipv6": 18,
+  "added": 5906,
+  "removed": 5906,
+  "unique_last_window": 85501,
+  "window_days": 30
  }
 ]

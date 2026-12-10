@@ -1,37 +1,37 @@
 {
- "snapshot_at": "2026-12-10T04:01:01Z",
+ "snapshot_at": "2026-12-10T09:01:01Z",
  "total": 10000,
  "top": 100,
  "data": [
   {
    "asn": "AS8075",
    "as_name": "Microsoft Corporation",
-   "count": 647
-  },
-  {
-   "asn": "AS15169",
-   "as_name": "Google LLC",
-   "count": 430
+   "count": 704
   },
   {
    "asn": "AS45102",
    "as_name": "Alibaba (US) Technology Co., Ltd.",
-   "count": 380
-  },
-  {
-   "asn": "AS396982",
-   "as_name": "Google LLC",
-   "count": 377
-  },
-  {
-   "asn": "AS398324",
-   "as_name": "Censys, Inc.",
-   "count": 332
+   "count": 537
   },
   {
    "asn": "AS14061",
    "as_name": "DigitalOcean, LLC",
-   "count": 320
+   "count": 346
+  },
+  {
+   "asn": "AS398324",
+   "as_name": "Censys, Inc.",
+   "count": 338
+  },
+  {
+   "asn": "AS6939",
+   "as_name": "Hurricane Electric LLC",
+   "count": 337
+  },
+  {
+   "asn": "AS15169",
+   "as_name": "Google LLC",
+   "count": 327
   },
   {
    "asn": "AS25369",
@@ -41,241 +41,251 @@
   {
    "asn": "AS135377",
    "as_name": "UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED",
-   "count": 297
+   "count": 283
   },
   {
    "asn": "AS63949",
    "as_name": "Akamai Connected Cloud",
-   "count": 243
-  },
-  {
-   "asn": "AS6939",
-   "as_name": "Hurricane Electric LLC",
-   "count": 231
-  },
-  {
-   "asn": "AS132203",
-   "as_name": "Tencent Building, Kejizhongyi Avenue",
-   "count": 209
-  },
-  {
-   "asn": "AS31898",
-   "as_name": "Oracle Corporation",
-   "count": 164
-  },
-  {
-   "asn": "AS4766",
-   "as_name": "Korea Telecom",
-   "count": 158
+   "count": 245
   },
   {
    "asn": "AS211298",
    "as_name": "Driftnet Ltd",
-   "count": 157
+   "count": 220
   },
   {
-   "asn": "AS4134",
-   "as_name": "CHINANET BACKBONE",
-   "count": 146
+   "asn": "AS132203",
+   "as_name": "Tencent Building, Kejizhongyi Avenue",
+   "count": 217
   },
   {
-   "asn": "AS45090",
-   "as_name": "Shenzhen Tencent Computer Systems Company Limited",
-   "count": 140
+   "asn": "AS4766",
+   "as_name": "Korea Telecom",
+   "count": 176
   },
   {
    "asn": "AS14618",
    "as_name": "Amazon.com, Inc.",
-   "count": 136
+   "count": 166
   },
   {
-   "asn": "AS209334",
-   "as_name": "Modat B.V.",
-   "count": 116
+   "asn": "AS31898",
+   "as_name": "Oracle Corporation",
+   "count": 153
   },
   {
-   "asn": "AS198364",
-   "as_name": "BANATSYNC SRL",
-   "count": 105
-  },
-  {
-   "asn": "AS22773",
-   "as_name": "Cox Communications, LLC",
-   "count": 102
-  },
-  {
-   "asn": "AS51167",
-   "as_name": "Contabo GmbH",
-   "count": 89
-  },
-  {
-   "asn": "AS4837",
-   "as_name": "CHINA UNICOM China169 Backbone",
-   "count": 77
-  },
-  {
-   "asn": "AS48090",
-   "as_name": "TECHOFF SRV LIMITED",
-   "count": 73
-  },
-  {
-   "asn": "AS211680",
-   "as_name": "NSEC - Sistemas Informaticos, S.A.",
-   "count": 73
-  },
-  {
-   "asn": "AS197170",
-   "as_name": "TechTies Inc.",
-   "count": 71
-  },
-  {
-   "asn": "AS16276",
-   "as_name": "OVH SAS",
-   "count": 69
-  },
-  {
-   "asn": "AS21859",
-   "as_name": "Zenlayer Inc",
-   "count": 69
+   "asn": "AS4134",
+   "as_name": "CHINANET BACKBONE",
+   "count": 152
   },
   {
    "asn": "AS22168",
    "as_name": "The Shadowserver Foundation, Inc.",
-   "count": 69
+   "count": 127
   },
   {
-   "asn": "AS209630",
-   "as_name": "LLC VASH KREDIT BANK",
-   "count": 65
+   "asn": "AS22773",
+   "as_name": "Cox Communications Inc.",
+   "count": 121
   },
   {
-   "asn": "AS37963",
-   "as_name": "Hangzhou Alibaba Advertising Co.,Ltd.",
-   "count": 61
+   "asn": "AS45090",
+   "as_name": "Shenzhen Tencent Computer Systems Company Limited",
+   "count": 112
   },
   {
-   "asn": "AS9808",
-   "as_name": "China Mobile Communications Group Co., Ltd.",
-   "count": 59
+   "asn": "AS4837",
+   "as_name": "CHINA UNICOM China169 Backbone",
+   "count": 102
   },
   {
-   "asn": "AS403005",
-   "as_name": "Blatant Technologies, LLC",
-   "count": 56
+   "asn": "AS198364",
+   "as_name": "BANATSYNC SRL",
+   "count": 96
   },
   {
-   "asn": "AS7922",
-   "as_name": "Comcast Cable Communications, LLC",
-   "count": 50
+   "asn": "AS209334",
+   "as_name": "Modat B.V.",
+   "count": 95
   },
   {
-   "asn": "AS137718",
-   "as_name": "Beijing Volcano Engine Technology Co., Ltd.",
-   "count": 48
+   "asn": "AS396982",
+   "as_name": "Google LLC",
+   "count": 94
   },
   {
-   "asn": "AS137409",
-   "as_name": "GSL Networks Pty LTD",
-   "count": 44
+   "asn": "AS211680",
+   "as_name": "NSEC - Sistemas Informaticos, S.A.",
+   "count": 92
   },
   {
-   "asn": "AS16509",
-   "as_name": "Amazon.com, Inc.",
-   "count": 42
+   "asn": "AS21859",
+   "as_name": "Zenlayer Inc",
+   "count": 88
   },
   {
-   "asn": "AS36352",
-   "as_name": "HostPapa",
-   "count": 41
-  },
-  {
-   "asn": "AS4811",
-   "as_name": "China Telecom (Group)",
-   "count": 38
-  },
-  {
-   "asn": "AS207043",
-   "as_name": "DEDIK SERVICES LIMITED",
-   "count": 38
-  },
-  {
-   "asn": "AS38365",
-   "as_name": "Beijing Baidu Netcom Science and Technology Co., Ltd.",
-   "count": 37
-  },
-  {
-   "asn": "AS47890",
-   "as_name": "UNMANAGED LTD",
-   "count": 36
+   "asn": "AS197170",
+   "as_name": "TechTies Inc.",
+   "count": 83
   },
   {
    "asn": "AS13335",
    "as_name": "Cloudflare, Inc.",
-   "count": 36
+   "count": 65
   },
   {
-   "asn": "AS51396",
-   "as_name": "Pfcloud UG",
-   "count": 34
+   "asn": "AS48090",
+   "as_name": "TECHOFF SRV LIMITED",
+   "count": 63
   },
   {
-   "asn": "AS199457",
-   "as_name": "SolidCore Hosting LTD",
-   "count": 33
+   "asn": "AS209630",
+   "as_name": "LLC VASH KREDIT BANK",
+   "count": 60
   },
   {
-   "asn": "AS218785",
-   "as_name": "TC DATACENTER LIMITED",
-   "count": 33
+   "asn": "AS16276",
+   "as_name": "OVH SAS",
+   "count": 59
   },
   {
-   "asn": "AS10439",
-   "as_name": "CariNet, Inc.",
-   "count": 32
+   "asn": "AS16509",
+   "as_name": "Amazon.com, Inc.",
+   "count": 57
+  },
+  {
+   "asn": "AS37963",
+   "as_name": "Hangzhou Alibaba Advertising Co.,Ltd.",
+   "count": 54
+  },
+  {
+   "asn": "AS9808",
+   "as_name": "China Mobile Communications Group Co., Ltd.",
+   "count": 50
+  },
+  {
+   "asn": "AS208843",
+   "as_name": "Alpha Strike Labs GmbH",
+   "count": 47
+  },
+  {
+   "asn": "AS51167",
+   "as_name": "Contabo GmbH",
+   "count": 44
+  },
+  {
+   "asn": "AS137718",
+   "as_name": "Beijing Volcano Engine Technology Co., Ltd.",
+   "count": 44
+  },
+  {
+   "asn": "AS38365",
+   "as_name": "Beijing Baidu Netcom Science and Technology Co., Ltd.",
+   "count": 44
   },
   {
    "asn": "AS29066",
    "as_name": "velia.net Internetdienste GmbH",
-   "count": 31
+   "count": 41
+  },
+  {
+   "asn": "AS403005",
+   "as_name": "Blatant Technologies, LLC",
+   "count": 39
+  },
+  {
+   "asn": "AS47890",
+   "as_name": "UNMANAGED LTD",
+   "count": 37
+  },
+  {
+   "asn": "AS7922",
+   "as_name": "Comcast Cable Communications, LLC",
+   "count": 37
+  },
+  {
+   "asn": "AS197769",
+   "as_name": "VPS Dedicated LLC",
+   "count": 35
+  },
+  {
+   "asn": "AS9541",
+   "as_name": "Cyber Internet Services (Pvt) Ltd.",
+   "count": 33
   },
   {
    "asn": "AS9498",
    "as_name": "BHARTI Airtel Ltd.",
+   "count": 33
+  },
+  {
+   "asn": "AS42969",
+   "as_name": "Alpha Strike Labs GmbH",
+   "count": 33
+  },
+  {
+   "asn": "AS4811",
+   "as_name": "China Telecom (Group)",
+   "count": 31
+  },
+  {
+   "asn": "AS137409",
+   "as_name": "GSL Networks Pty LTD",
+   "count": 31
+  },
+  {
+   "asn": "AS212238",
+   "as_name": "Datacamp Limited",
    "count": 30
   },
   {
-   "asn": "AS50360",
-   "as_name": "Tamatiya EOOD",
-   "count": 30
+   "asn": "AS4818",
+   "as_name": "DiGi Telecommunications Sdn. Bhd.",
+   "count": 29
   },
   {
    "asn": "AS202425",
    "as_name": "IP Volume inc",
-   "count": 30
+   "count": 29
   },
   {
-   "asn": "AS8193",
-   "as_name": "\"Uzbektelekom\" Joint Stock Company",
+   "asn": "AS51396",
+   "as_name": "Pfcloud UG",
+   "count": 28
+  },
+  {
+   "asn": "AS50360",
+   "as_name": "Tamatiya EOOD",
+   "count": 28
+  },
+  {
+   "asn": "AS7545",
+   "as_name": "TPG Telecom Limited",
    "count": 27
+  },
+  {
+   "asn": "AS36352",
+   "as_name": "HostPapa",
+   "count": 27
+  },
+  {
+   "asn": "AS199457",
+   "as_name": "SolidCore Hosting LTD",
+   "count": 26
   },
   {
    "asn": "AS24560",
    "as_name": "Bharti Airtel Ltd., Telemedia Services",
-   "count": 27
-  },
-  {
-   "asn": "AS8560",
-   "as_name": "IONOS SE",
    "count": 26
   },
   {
-   "asn": "AS24940",
-   "as_name": "Hetzner Online GmbH",
+   "asn": "AS45899",
+   "as_name": "VNPT Corp",
    "count": 25
   },
   {
-   "asn": "AS201814",
-   "as_name": "MEVSPACE sp. z o.o.",
+   "asn": "AS215778",
+   "as_name": "Alpha Strike Labs GmbH",
    "count": 25
   },
   {
@@ -284,203 +294,198 @@
    "count": 24
   },
   {
-   "asn": "AS4818",
-   "as_name": "DiGi Telecommunications Sdn. Bhd.",
-   "count": 24
-  },
-  {
-   "asn": "AS9541",
-   "as_name": "Cyber Internet Services (Pvt) Ltd.",
-   "count": 24
-  },
-  {
    "asn": "AS10429",
    "as_name": "TELEFÔNICA BRASIL S.A",
    "count": 24
   },
   {
-   "asn": "AS208843",
-   "as_name": "Alpha Strike Labs GmbH",
-   "count": 24
-  },
-  {
-   "asn": "AS9318",
-   "as_name": "SK Broadband Co Ltd",
+   "asn": "AS24940",
+   "as_name": "Hetzner Online GmbH",
    "count": 23
-  },
-  {
-   "asn": "AS45899",
-   "as_name": "VNPT Corp",
-   "count": 23
-  },
-  {
-   "asn": "AS18881",
-   "as_name": "TELEFÔNICA BRASIL S.A",
-   "count": 23
-  },
-  {
-   "asn": "AS17421",
-   "as_name": "Mobile Business Group",
-   "count": 22
-  },
-  {
-   "asn": "AS216014",
-   "as_name": "BestDC Limited",
-   "count": 22
-  },
-  {
-   "asn": "AS208137",
-   "as_name": "Feo Prest SRL",
-   "count": 22
-  },
-  {
-   "asn": "AS212238",
-   "as_name": "Datacamp Limited",
-   "count": 21
-  },
-  {
-   "asn": "AS9829",
-   "as_name": "National Internet Backbone",
-   "count": 21
-  },
-  {
-   "asn": "AS150436",
-   "as_name": "Byteplus Pte. Ltd.",
-   "count": 20
-  },
-  {
-   "asn": "AS398101",
-   "as_name": "GoDaddy.com, LLC",
-   "count": 20
-  },
-  {
-   "asn": "AS197540",
-   "as_name": "netcup GmbH",
-   "count": 20
-  },
-  {
-   "asn": "AS23724",
-   "as_name": "IDC, China Telecommunications Corporation",
-   "count": 20
-  },
-  {
-   "asn": "AS9009",
-   "as_name": "M247 Europe SRL",
-   "count": 19
-  },
-  {
-   "asn": "AS7545",
-   "as_name": "TPG Telecom Limited",
-   "count": 19
-  },
-  {
-   "asn": "AS206092",
-   "as_name": "F.N.S. HOLDINGS LIMITED",
-   "count": 19
-  },
-  {
-   "asn": "AS215778",
-   "as_name": "Alpha Strike Labs GmbH",
-   "count": 19
-  },
-  {
-   "asn": "AS12876",
-   "as_name": "Scaleway SAS",
-   "count": 19
-  },
-  {
-   "asn": "AS42969",
-   "as_name": "Alpha Strike Labs GmbH",
-   "count": 19
-  },
-  {
-   "asn": "AS49870",
-   "as_name": "Alsycon B.V.",
-   "count": 19
-  },
-  {
-   "asn": "AS3786",
-   "as_name": "LG DACOM Corporation",
-   "count": 18
-  },
-  {
-   "asn": "AS12389",
-   "as_name": "PJSC Rostelecom",
-   "count": 18
-  },
-  {
-   "asn": "AS401626",
-   "as_name": "Netiface America, Inc.",
-   "count": 18
-  },
-  {
-   "asn": "AS197769",
-   "as_name": "VPS Dedicated LLC",
-   "count": 18
-  },
-  {
-   "asn": "AS7552",
-   "as_name": "Viettel Group",
-   "count": 17
-  },
-  {
-   "asn": "AS141679",
-   "as_name": "China Telecom Beijing Tianjin Hebei Big Data Industry Park Branch",
-   "count": 17
-  },
-  {
-   "asn": "AS3462",
-   "as_name": "Data Communication Business Group",
-   "count": 16
-  },
-  {
-   "asn": "AS53667",
-   "as_name": "FranTech Solutions",
-   "count": 15
-  },
-  {
-   "asn": "AS8151",
-   "as_name": "Uninet S.A. de C.V.",
-   "count": 15
-  },
-  {
-   "asn": "AS45204",
-   "as_name": "GEMNET LLC",
-   "count": 15
-  },
-  {
-   "asn": "AS701",
-   "as_name": "Verizon Business",
-   "count": 14
-  },
-  {
-   "asn": "AS213790",
-   "as_name": "Limited Network LTD",
-   "count": 14
-  },
-  {
-   "asn": "AS4812",
-   "as_name": "China Telecom (Group)",
-   "count": 14
   },
   {
    "asn": "AS25159",
    "as_name": "PJSC MegaFon",
-   "count": 13
+   "count": 23
   },
   {
-   "asn": "AS7713",
-   "as_name": "PT Telekomunikasi Indonesia",
-   "count": 13
+   "asn": "AS12389",
+   "as_name": "PJSC Rostelecom",
+   "count": 23
+  },
+  {
+   "asn": "AS9318",
+   "as_name": "SK Broadband Co Ltd",
+   "count": 22
+  },
+  {
+   "asn": "AS218785",
+   "as_name": "TC DATACENTER LIMITED",
+   "count": 22
+  },
+  {
+   "asn": "AS201814",
+   "as_name": "MEVSPACE sp. z o.o.",
+   "count": 22
+  },
+  {
+   "asn": "AS8193",
+   "as_name": "\"Uzbektelekom\" Joint Stock Company",
+   "count": 22
+  },
+  {
+   "asn": "AS3786",
+   "as_name": "LG DACOM Corporation",
+   "count": 21
+  },
+  {
+   "asn": "AS23724",
+   "as_name": "IDC, China Telecommunications Corporation",
+   "count": 21
+  },
+  {
+   "asn": "AS12876",
+   "as_name": "Scaleway SAS",
+   "count": 21
+  },
+  {
+   "asn": "AS10439",
+   "as_name": "CariNet, Inc.",
+   "count": 21
+  },
+  {
+   "asn": "AS8151",
+   "as_name": "Uninet S.A. de C.V.",
+   "count": 21
+  },
+  {
+   "asn": "AS3462",
+   "as_name": "Data Communication Business Group",
+   "count": 20
+  },
+  {
+   "asn": "AS7552",
+   "as_name": "Viettel Group",
+   "count": 20
+  },
+  {
+   "asn": "AS18881",
+   "as_name": "TELEFÔNICA BRASIL S.A",
+   "count": 20
+  },
+  {
+   "asn": "AS8560",
+   "as_name": "IONOS SE",
+   "count": 19
+  },
+  {
+   "asn": "AS9829",
+   "as_name": "National Internet Backbone",
+   "count": 19
+  },
+  {
+   "asn": "AS216014",
+   "as_name": "BestDC Limited",
+   "count": 19
+  },
+  {
+   "asn": "AS4812",
+   "as_name": "China Telecom (Group)",
+   "count": 18
+  },
+  {
+   "asn": "AS398101",
+   "as_name": "GoDaddy.com, LLC",
+   "count": 18
+  },
+  {
+   "asn": "AS396356",
+   "as_name": "Latitude.sh",
+   "count": 18
+  },
+  {
+   "asn": "AS208137",
+   "as_name": "Feo Prest SRL",
+   "count": 18
+  },
+  {
+   "asn": "AS9009",
+   "as_name": "M247 Europe SRL",
+   "count": 17
+  },
+  {
+   "asn": "AS62240",
+   "as_name": "Clouvider Limited",
+   "count": 17
+  },
+  {
+   "asn": "AS9465",
+   "as_name": "AGOTOZ PTE. LTD.",
+   "count": 17
+  },
+  {
+   "asn": "AS401626",
+   "as_name": "Netiface America, Inc.",
+   "count": 16
+  },
+  {
+   "asn": "AS29518",
+   "as_name": "Bredband2 AB",
+   "count": 16
+  },
+  {
+   "asn": "AS7018",
+   "as_name": "AT&T Enterprises, LLC",
+   "count": 15
+  },
+  {
+   "asn": "AS174",
+   "as_name": "Cogent Communications, LLC",
+   "count": 15
+  },
+  {
+   "asn": "AS150436",
+   "as_name": "Byteplus Pte. Ltd.",
+   "count": 15
   },
   {
    "asn": "AS215925",
    "as_name": "VPSVAULT.HOST LTD",
+   "count": 15
+  },
+  {
+   "asn": "AS9121",
+   "as_name": "Turk Telekomunikasyon Anonim Sirketi",
+   "count": 15
+  },
+  {
+   "asn": "AS7713",
+   "as_name": "PT Telekomunikasi Indonesia",
+   "count": 14
+  },
+  {
+   "asn": "AS55330",
+   "as_name": "AFGHANTELECOM GOVERNMENT COMMUNICATION NETWORK",
+   "count": 14
+  },
+  {
+   "asn": "AS20115",
+   "as_name": "Charter Communications LLC",
    "count": 13
   },
   {
-   "asn": "AS202306",
-   "as_name": "HOSTGLOBAL.PLUS LTD",
+   "asn": "AS6849",
+   "as_name": "JSC \"Ukrtelecom\"",
+   "count": 13
+  },
+  {
+   "asn": "AS53667",
+   "as_name": "FranTech Solutions",
+   "count": 13
+  },
+  {
+   "asn": "AS209366",
+   "as_name": "SEMrush CY LTD",
    "count": 13
   },
   {
@@ -489,18 +494,13 @@
    "count": 13
   },
   {
-   "asn": "AS9465",
-   "as_name": "AGOTOZ PTE. LTD.",
+   "asn": "AS26599",
+   "as_name": "TELEFÔNICA BRASIL S.A",
    "count": 13
   },
   {
-   "asn": "AS211590",
-   "as_name": "Bucklog SARL",
-   "count": 13
-  },
-  {
-   "asn": "AS50219",
-   "as_name": "Valence Technology Co.",
+   "asn": "AS24757",
+   "as_name": "Ethio Telecom",
    "count": 13
   }
  ]
