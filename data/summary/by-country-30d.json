@@ -1,289 +1,289 @@
 {
  "window_days": 30,
- "window_start": "2026-11-16T14:00:56Z",
- "snapshot_at": "2026-12-16T14:00:56Z",
- "total": 95851,
+ "window_start": "2026-11-16T23:00:23Z",
+ "snapshot_at": "2026-12-16T23:00:23Z",
+ "total": 96781,
  "data": [
   {
    "country_code": "US",
    "country": "United States",
-   "count": 24946,
-   "percent": 26.03
+   "count": 25326,
+   "percent": 26.17
   },
   {
    "country_code": "CN",
    "country": "China",
-   "count": 8195,
-   "percent": 8.55
+   "count": 8255,
+   "percent": 8.53
   },
   {
    "country_code": "NL",
    "country": "The Netherlands",
-   "count": 5106,
-   "percent": 5.33
+   "count": 5152,
+   "percent": 5.32
   },
   {
    "country_code": "DE",
    "country": "Germany",
-   "count": 4481,
-   "percent": 4.67
+   "count": 4543,
+   "percent": 4.69
   },
   {
    "country_code": "SG",
    "country": "Singapore",
-   "count": 4154,
-   "percent": 4.33
+   "count": 4183,
+   "percent": 4.32
   },
   {
    "country_code": "BR",
    "country": "Brazil",
-   "count": 2699,
-   "percent": 2.82
+   "count": 2718,
+   "percent": 2.81
   },
   {
    "country_code": "IN",
    "country": "India",
-   "count": 2649,
+   "count": 2673,
    "percent": 2.76
   },
   {
    "country_code": "GB",
    "country": "United Kingdom",
-   "count": 2545,
+   "count": 2575,
    "percent": 2.66
   },
   {
    "country_code": "RU",
    "country": "Russia",
-   "count": 2432,
-   "percent": 2.54
+   "count": 2448,
+   "percent": 2.53
   },
   {
    "country_code": "FR",
    "country": "France",
-   "count": 2365,
-   "percent": 2.47
+   "count": 2405,
+   "percent": 2.48
   },
   {
    "country_code": "KR",
    "country": "South Korea",
-   "count": 2351,
-   "percent": 2.45
+   "count": 2357,
+   "percent": 2.44
   },
   {
    "country_code": "UA",
    "country": "Ukraine",
-   "count": 2168,
-   "percent": 2.26
+   "count": 2171,
+   "percent": 2.24
   },
   {
    "country_code": "AR",
    "country": "Argentina",
-   "count": 1911,
+   "count": 1930,
    "percent": 1.99
   },
   {
    "country_code": "HK",
    "country": "Hong Kong",
-   "count": 1619,
-   "percent": 1.69
+   "count": 1627,
+   "percent": 1.68
   },
   {
    "country_code": "PK",
    "country": "Pakistan",
-   "count": 1610,
-   "percent": 1.68
+   "count": 1618,
+   "percent": 1.67
   },
   {
    "country_code": "JP",
    "country": "Japan",
-   "count": 1331,
+   "count": 1341,
    "percent": 1.39
   },
   {
    "country_code": "ID",
    "country": "Indonesia",
-   "count": 1280,
-   "percent": 1.34
+   "count": 1291,
+   "percent": 1.33
   },
   {
    "country_code": "CA",
    "country": "Canada",
-   "count": 1269,
-   "percent": 1.32
+   "count": 1289,
+   "percent": 1.33
   },
   {
    "country_code": "MY",
    "country": "Malaysia",
-   "count": 1168,
-   "percent": 1.22
+   "count": 1169,
+   "percent": 1.21
   },
   {
    "country_code": "BE",
    "country": "Belgium",
    "count": 1156,
-   "percent": 1.21
+   "percent": 1.19
   },
   {
    "country_code": "UZ",
    "country": "Uzbekistan",
-   "count": 1057,
-   "percent": 1.1
+   "count": 1059,
+   "percent": 1.09
   },
   {
    "country_code": "VN",
    "country": "Vietnam",
-   "count": 1012,
-   "percent": 1.06
+   "count": 1020,
+   "percent": 1.05
   },
   {
    "country_code": "MX",
    "country": "Mexico",
-   "count": 968,
+   "count": 978,
    "percent": 1.01
   },
   {
    "country_code": "IT",
    "country": "Italy",
-   "count": 852,
+   "count": 859,
    "percent": 0.89
   },
   {
    "country_code": "SE",
    "country": "Sweden",
-   "count": 798,
+   "count": 808,
    "percent": 0.83
   },
   {
    "country_code": "CL",
    "country": "Chile",
-   "count": 783,
-   "percent": 0.82
+   "count": 785,
+   "percent": 0.81
   },
   {
    "country_code": "TW",
    "country": "Taiwan",
-   "count": 781,
+   "count": 784,
    "percent": 0.81
   },
   {
    "country_code": "BD",
    "country": "Bangladesh",
-   "count": 773,
-   "percent": 0.81
-  },
-  {
-   "country_code": "TR",
-   "country": "Turkey",
-   "count": 667,
-   "percent": 0.7
+   "count": 778,
+   "percent": 0.8
   },
   {
    "country_code": "AU",
    "country": "Australia",
-   "count": 663,
-   "percent": 0.69
+   "count": 674,
+   "percent": 0.7
+  },
+  {
+   "country_code": "TR",
+   "country": "Turkey",
+   "count": 674,
+   "percent": 0.7
   },
   {
    "country_code": "ES",
    "country": "Spain",
-   "count": 657,
-   "percent": 0.69
+   "count": 659,
+   "percent": 0.68
   },
   {
    "country_code": "CO",
    "country": "Colombia",
-   "count": 639,
+   "count": 644,
    "percent": 0.67
   },
   {
    "country_code": "PL",
    "country": "Poland",
-   "count": 634,
+   "count": 641,
    "percent": 0.66
   },
   {
    "country_code": "TH",
    "country": "Thailand",
-   "count": 546,
+   "count": 548,
    "percent": 0.57
   },
   {
    "country_code": "FI",
    "country": "Finland",
-   "count": 454,
+   "count": 457,
    "percent": 0.47
   },
   {
    "country_code": "ZA",
    "country": "South Africa",
-   "count": 428,
-   "percent": 0.45
+   "count": 429,
+   "percent": 0.44
   },
   {
    "country_code": "IR",
    "country": "Iran",
-   "count": 348,
+   "count": 353,
    "percent": 0.36
   },
   {
    "country_code": "BG",
    "country": "Bulgaria",
-   "count": 346,
+   "count": 352,
    "percent": 0.36
   },
   {
    "country_code": "RO",
    "country": "Romania",
-   "count": 345,
+   "count": 347,
    "percent": 0.36
   },
   {
    "country_code": "CH",
    "country": "Switzerland",
-   "count": 344,
+   "count": 345,
    "percent": 0.36
   },
   {
    "country_code": "IE",
    "country": "Ireland",
    "count": 343,
-   "percent": 0.36
+   "percent": 0.35
   },
   {
    "country_code": "VE",
    "country": "Venezuela",
-   "count": 321,
+   "count": 324,
    "percent": 0.33
   },
   {
    "country_code": "KE",
    "country": "Kenya",
-   "count": 309,
+   "count": 310,
    "percent": 0.32
   },
   {
    "country_code": "LT",
    "country": "Lithuania",
-   "count": 269,
+   "count": 272,
    "percent": 0.28
   },
   {
    "country_code": "IL",
    "country": "Israel",
-   "count": 251,
+   "count": 252,
    "percent": 0.26
   },
   {
    "country_code": "GE",
    "country": "Georgia",
-   "count": 226,
-   "percent": 0.24
+   "count": 227,
+   "percent": 0.23
   },
   {
    "country_code": "PH",
    "country": "Philippines",
-   "count": 213,
+   "count": 214,
    "percent": 0.22
   },
   {
@@ -295,13 +295,13 @@
   {
    "country_code": "KZ",
    "country": "Kazakhstan",
-   "count": 189,
+   "count": 192,
    "percent": 0.2
   },
   {
    "country_code": "EG",
    "country": "Egypt",
-   "count": 184,
+   "count": 187,
    "percent": 0.19
   },
   {
@@ -313,37 +313,37 @@
   {
    "country_code": "IQ",
    "country": "Iraq",
-   "count": 168,
-   "percent": 0.18
+   "count": 169,
+   "percent": 0.17
   },
   {
    "country_code": "SI",
    "country": "Slovenia",
-   "count": 150,
-   "percent": 0.16
-  },
-  {
-   "country_code": "MA",
-   "country": "Morocco",
-   "count": 150,
+   "count": 151,
    "percent": 0.16
   },
   {
    "country_code": "AE",
    "country": "United Arab Emirates",
-   "count": 147,
+   "count": 150,
+   "percent": 0.15
+  },
+  {
+   "country_code": "MA",
+   "country": "Morocco",
+   "count": 150,
    "percent": 0.15
   },
   {
    "country_code": "AT",
    "country": "Austria",
    "count": 130,
-   "percent": 0.14
+   "percent": 0.13
   },
   {
    "country_code": "PE",
    "country": "Peru",
-   "count": 129,
+   "count": 130,
    "percent": 0.13
   },
   {
@@ -353,33 +353,39 @@
    "percent": 0.13
   },
   {
+   "country_code": "CZ",
+   "country": "Czechia",
+   "count": 125,
+   "percent": 0.13
+  },
+  {
    "country_code": "MM",
    "country": "Myanmar",
    "count": 125,
    "percent": 0.13
   },
   {
-   "country_code": "CZ",
-   "country": "Czechia",
-   "count": 124,
-   "percent": 0.13
-  },
-  {
    "country_code": "NG",
    "country": "Nigeria",
-   "count": 119,
+   "count": 120,
    "percent": 0.12
   },
   {
    "country_code": "PT",
    "country": "Portugal",
-   "count": 118,
+   "count": 119,
    "percent": 0.12
   },
   {
    "country_code": "MD",
    "country": "Moldova",
-   "count": 118,
+   "count": 119,
+   "percent": 0.12
+  },
+  {
+   "country_code": "LV",
+   "country": "Latvia",
+   "count": 112,
    "percent": 0.12
   },
   {
@@ -389,15 +395,9 @@
    "percent": 0.12
   },
   {
-   "country_code": "LV",
-   "country": "Latvia",
-   "count": 111,
-   "percent": 0.12
-  },
-  {
    "country_code": "QA",
    "country": "Qatar",
-   "count": 110,
+   "count": 111,
    "percent": 0.11
   },
   {
@@ -439,7 +439,7 @@
   {
    "country_code": "SA",
    "country": "Saudi Arabia",
-   "count": 74,
+   "count": 75,
    "percent": 0.08
   },
   {
@@ -449,15 +449,15 @@
    "percent": 0.07
   },
   {
-   "country_code": "RS",
-   "country": "Serbia",
-   "count": 68,
+   "country_code": "HU",
+   "country": "Hungary",
+   "count": 69,
    "percent": 0.07
   },
   {
-   "country_code": "HU",
-   "country": "Hungary",
-   "count": 66,
+   "country_code": "RS",
+   "country": "Serbia",
+   "count": 68,
    "percent": 0.07
   },
   {
@@ -487,7 +487,7 @@
   {
    "country_code": "UG",
    "country": "Uganda",
-   "count": 51,
+   "count": 52,
    "percent": 0.05
   },
   {
@@ -504,7 +504,7 @@
   },
   {
    "country_code": "CR",
-   "country": null,
+   "country": "Costa Rica",
    "count": 49,
    "percent": 0.05
   },
@@ -558,14 +558,14 @@
   },
   {
    "country_code": "OM",
-   "country": "Oman",
+   "country": null,
    "count": 40,
    "percent": 0.04
   },
   {
    "country_code": "KH",
    "country": "Cambodia",
-   "count": 38,
+   "count": 39,
    "percent": 0.04
   },
   {
@@ -575,15 +575,15 @@
    "percent": 0.04
   },
   {
-   "country_code": "GT",
-   "country": "Guatemala",
+   "country_code": "SK",
+   "country": "Slovakia",
    "count": 35,
    "percent": 0.04
   },
   {
-   "country_code": "SK",
-   "country": "Slovakia",
-   "count": 34,
+   "country_code": "GT",
+   "country": "Guatemala",
+   "count": 35,
    "percent": 0.04
   },
   {
@@ -600,8 +600,14 @@
   },
   {
    "country_code": "BH",
-   "country": null,
+   "country": "Bahrain",
    "count": 31,
+   "percent": 0.03
+  },
+  {
+   "country_code": "TJ",
+   "country": "Tajikistan",
+   "count": 28,
    "percent": 0.03
   },
   {
@@ -611,9 +617,9 @@
    "percent": 0.03
   },
   {
-   "country_code": "TJ",
-   "country": "Tajikistan",
-   "count": 26,
+   "country_code": "JM",
+   "country": "Jamaica",
+   "count": 27,
    "percent": 0.03
   },
   {
@@ -641,16 +647,10 @@
    "percent": 0.03
   },
   {
-   "country_code": "JM",
-   "country": null,
-   "count": 25,
-   "percent": 0.03
-  },
-  {
    "country_code": "KG",
    "country": "Kyrgyzstan",
    "count": 24,
-   "percent": 0.03
+   "percent": 0.02
   },
   {
    "country_code": "HR",
@@ -702,7 +702,7 @@
   },
   {
    "country_code": "CY",
-   "country": "Cyprus",
+   "country": null,
    "count": 21,
    "percent": 0.02
   },
@@ -714,13 +714,13 @@
   },
   {
    "country_code": "MQ",
-   "country": "Martinique",
+   "country": null,
    "count": 20,
    "percent": 0.02
   },
   {
    "country_code": "SV",
-   "country": null,
+   "country": "El Salvador",
    "count": 18,
    "percent": 0.02
   },
@@ -750,7 +750,7 @@
   },
   {
    "country_code": "MK",
-   "country": "North Macedonia",
+   "country": null,
    "count": 14,
    "percent": 0.01
   },
@@ -762,19 +762,19 @@
   },
   {
    "country_code": "MT",
-   "country": "Malta",
+   "country": null,
    "count": 12,
    "percent": 0.01
   },
   {
    "country_code": "BA",
-   "country": null,
+   "country": "Bosnia and Herzegovina",
    "count": 11,
    "percent": 0.01
   },
   {
    "country_code": "LY",
-   "country": "Libya",
+   "country": null,
    "count": 11,
    "percent": 0.01
   },
@@ -798,13 +798,13 @@
   },
   {
    "country_code": "LB",
-   "country": null,
+   "country": "Lebanon",
    "count": 10,
    "percent": 0.01
   },
   {
    "country_code": "GF",
-   "country": "French Guiana",
+   "country": null,
    "count": 9,
    "percent": 0.01
   },
@@ -852,13 +852,13 @@
   },
   {
    "country_code": "CG",
-   "country": "Republic of the Congo",
+   "country": null,
    "count": 6,
    "percent": 0.01
   },
   {
    "country_code": "NI",
-   "country": null,
+   "country": "Nicaragua",
    "count": 5,
    "percent": 0.01
   },
@@ -882,7 +882,7 @@
   },
   {
    "country_code": "TM",
-   "country": "Turkmenistan",
+   "country": null,
    "count": 5,
    "percent": 0.01
   },
@@ -906,13 +906,13 @@
   },
   {
    "country_code": "CD",
-   "country": null,
+   "country": "Democratic Republic of the Congo",
    "count": 4,
    "percent": 0.0
   },
   {
    "country_code": "CV",
-   "country": null,
+   "country": "Cabo Verde",
    "count": 4,
    "percent": 0.0
   },
@@ -954,7 +954,7 @@
   },
   {
    "country_code": "SD",
-   "country": "Sudan",
+   "country": null,
    "count": 3,
    "percent": 0.0
   },
@@ -972,7 +972,7 @@
   },
   {
    "country_code": "BI",
-   "country": "Burundi",
+   "country": null,
    "count": 3,
    "percent": 0.0
   },
@@ -1014,7 +1014,7 @@
   },
   {
    "country_code": "SZ",
-   "country": "Eswatini",
+   "country": null,
    "count": 2,
    "percent": 0.0
   },
@@ -1026,7 +1026,7 @@
   },
   {
    "country_code": "YE",
-   "country": null,
+   "country": "Yemen",
    "count": 2,
    "percent": 0.0
   },
